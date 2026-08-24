@@ -1,0 +1,1778 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <PatternedLineMarks />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='_17875997164130' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Data (gender_pay_gap)' inline='true' name='federated.1w755j500q9p9u17h5q8y1654sxq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='gender_pay_gap' name='excel-direct.0oy7wrx1l2n6j515wltaz1aopxsf'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Admin/Desktop/GO_IT/СТАЖУВАННЯ/gender_pay_gap.xlsx' interpretationMode='0' password='' server='' validate='no' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0oy7wrx1l2n6j515wltaz1aopxsf' name='Data' table='[Data$]' type='table'>
+          <columns gridOrigin='A1:G809:no:A1:G809:0' header='yes' outcome='6'>
+            <column datatype='string' name='Період' ordinal='0' />
+            <column datatype='string' name='Вид економічної діяльності' ordinal='1' />
+            <column datatype='string' name='Територіальний розріз' ordinal='2' />
+            <column datatype='integer' name='Зарплата жінок' ordinal='3' />
+            <column datatype='integer' name='Зарплата чоловіків' ordinal='4' />
+            <column datatype='real' name='Співвідношення (%)' ordinal='5' />
+            <column datatype='real' name='Розрив (%)' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Data]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G809:no:A1:G809:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Період</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Період]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Період</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LUK_RUA_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Вид економічної діяльності</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Вид економічної діяльності]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Вид економічної діяльності</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LUK_RUA_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Територіальний розріз</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Територіальний розріз]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Територіальний розріз</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LUK_RUA_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Зарплата жінок</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Зарплата жінок]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Зарплата жінок</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Зарплата чоловіків</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Зарплата чоловіків]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Зарплата чоловіків</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Співвідношення (%)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Співвідношення (%)]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Співвідношення (%)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Розрив (%)</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Розрив (%)]</local-name>
+            <parent-name>[Data]</parent-name>
+            <remote-alias>Розрив (%)</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата жінок:qk]&quot;' value='Середня оплата для жінок' />
+          <alias key='&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата чоловіків:qk]&quot;' value='Середня оплата для чоловіків' />
+        </aliases>
+      </column>
+      <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+      </column>
+      <column caption='Гендерний розрив (%)' datatype='real' name='[Calculation_0349956953837569]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(1 - (AVG([Зарплата жінок]) / AVG([Зарплата чоловіків]))) * 100' />
+      </column>
+      <column caption='Динаміка розриву' datatype='real' default-format='*+#,##0.00 &quot;в.п.&quot;;-#,##0.00 &quot;в.п.&quot;' name='[Calculation_1020659372466176]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(AVG(IF [Період] = &apos;2026-Q1&apos; THEN [Розрив (%)] END))-(AVG(IF [Період] = &apos;2021-Q1&apos; THEN [Розрив (%)] END))' />
+      </column>
+      <column caption='Data' datatype='table' name='[__tableau_internal_object_id__].[Data_2018508EB8CA476683D95C54C3CC6702]' role='measure' type='quantitative' />
+      <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+      <column aggregation='None' caption='Діапазон розриву (%)' datatype='integer' name='[Розрив (%) (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='0' formula='[Розрив (%)]' peg='0' size='5' />
+      </column>
+      <column datatype='real' name='[Розрив (%)]' role='measure' type='quantitative' />
+      <column-instance column='[Зарплата жінок]' derivation='Avg' name='[avg:Зарплата жінок:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Зарплата чоловіків]' derivation='Avg' name='[avg:Зарплата чоловіків:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Зарплата жінок]' derivation='Median' name='[med:Зарплата жінок:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0349956953837569]' derivation='User' name='[usr:Calculation_0349956953837569:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_19tcv680zag8f61c5ozwa10cvvfe.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/23/2026 06:34:36 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Період</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Період]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Період</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LUK_RUA' />
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Вид економічної діяльності</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Вид економічної діяльності]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Вид економічної діяльності</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LUK_RUA' />
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Територіальний розріз</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Територіальний розріз]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Територіальний розріз</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Data</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LUK_RUA' />
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Зарплата жінок</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Зарплата жінок]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Зарплата жінок</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>789</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Зарплата чоловіків</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Зарплата чоловіків]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Зарплата чоловіків</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Data</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>793</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Співвідношення (%)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Співвідношення (%)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Співвідношення (%)</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>717</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Розрив (%)</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Розрив (%)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Розрив (%)</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Data</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>717</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Data_2018508EB8CA476683D95C54C3CC6702]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout common-percentage='1' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' user-set-layout-v2='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#89b8da'>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата чоловіків:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]&quot;</bucket>
+            </map>
+            <map to='#f498b6'>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата жінок:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbed1'>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[med:Зарплата жінок:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Russia&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='Data' id='Data_2018508EB8CA476683D95C54C3CC6702'>
+            <properties context=''>
+              <relation connection='excel-direct.0oy7wrx1l2n6j515wltaz1aopxsf' name='Data' table='[Data$]' type='table'>
+                <columns gridOrigin='A1:G809:no:A1:G809:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Період' ordinal='0' />
+                  <column datatype='string' name='Вид економічної діяльності' ordinal='1' />
+                  <column datatype='string' name='Територіальний розріз' ordinal='2' />
+                  <column datatype='integer' name='Зарплата жінок' ordinal='3' />
+                  <column datatype='integer' name='Зарплата чоловіків' ordinal='4' />
+                  <column datatype='real' name='Співвідношення (%)' ordinal='5' />
+                  <column datatype='real' name='Розрив (%)' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1w755j500q9p9u17h5q8y1654sxq'>
+      <datasources>
+        <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+        <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+        <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]'>
+        <groupfilter function='level-members' level='[none:Період:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Max розрив грн'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book'>Максильний розрив </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+            </column>
+            <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953788416]' derivation='User' name='[usr:Calculation_0349956953788416:qk]' pivot='key' type='quantitative' />
+            <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]'>
+            <groupfilter count='1' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_0349956953788416]' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Вид економічної діяльності:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' />
+              <lod column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Вид  діяльності:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Гендерний розрив (грн):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]> ]]></run>
+                <run fontcolor='#666666' fontname='Benton Sans Book'>₴</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]> ]]></run>
+                <run fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'>₴</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DA14B8AD-E287-49F9-9905-D04FFD26B442}' />
+    </worksheet>
+    <worksheet name='Min розрив грн.'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book'>Мінімальний розрив</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+            </column>
+            <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953788416]' derivation='User' name='[usr:Calculation_0349956953788416:qk]' pivot='key' type='quantitative' />
+            <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]'>
+            <groupfilter count='1' end='bottom' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_0349956953788416]' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Авіаційний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Будівництво&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виготовлення виробів з деревини, паперу та  поліграфічна діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво автотранспортних засобів, причепів і напівпричепів та інших транспортних засобів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво гумових і пластмасових виробів, іншої неметалевої мінеральної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво електричного устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво коксу та продуктів нафтоперероблення&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво комп&apos;ютерів, електронної та оптичної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво машин і устатковання, н.в.і.у.&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво меблів, іншої продукції; ремонт і монтаж машин і устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво основних фармацевтичних продуктів і фармацевтичних препаратів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво харчових продуктів, напоїв і тютюнових виробів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво хімічних речовин і хімічної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водопостачання; каналізація, поводження з відходами&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Державне управління й оборона; обов&apos;язкове соціальне страхування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері адміністративного та допоміжного обслуговування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері творчості, мистецтва та розваг&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добування кам&apos;яного та бурого вугілля&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добувна промисловість і розроблення кар&apos;єрів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Інформація та телекомунікації&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Металургійне виробництво, виробництво готових металевих виробів, крім машин і устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Мистецтво, спорт, розваги та відпочинок&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наземний і трубопровідний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наукові дослідження та розробки&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Операції з нерухомим майном&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Оптова та роздрібна торгівля; ремонт автотранспортних засобів і мотоциклів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Освіта&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я та надання соціальної допомоги&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Переробна промисловість&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Постачання електроенергії, газу, пари та кондиційованого повітря&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Поштова та кур&apos;єрська діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Промисловість&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Професійна, наукова та технічна діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство та надання пов&apos;язаних із ними послуг&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство, лісове господарство та рибне господарство&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Складське господарство та допоміжна діяльність у сфері транспорту&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Текстильне виробництво, виробництво одягу, шкіри, виробів зі шкіри та інших матеріалів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Тимчасове розміщування й організація харчування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Транспорт, складське господарство, поштова та кур&apos;єрська діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Фінансова та страхова діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Функціювання бібліотек, архівів, музеїв та інших закладів культури&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' />
+              <lod column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Вид  діяльності:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Гендерний розрив (грн):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]> ]]></run>
+                <run bold='true' fontcolor='#666666'>Æ </run>
+                <run fontcolor='#666666' fontname='Benton Sans Book'>₴</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]>]]></run>
+                <run fontalignment='0' fontcolor='#555555' fontname='Benton Sans Book' fontsize='24'> ₴</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.8790607452392578' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{91E79AD1-2921-4025-BD72-3144A1D1C3F3}' />
+    </worksheet>
+    <worksheet name='Абсолютний розрив грн'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book'>Абсолютний розрив </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+            </column>
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953788416]' derivation='User' name='[usr:Calculation_0349956953788416:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Гендерний розрив (грн):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]> ]]></run>
+                <run fontcolor='#666666' fontname='Benton Sans Book'>₴</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]> ]]></run>
+                <run fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'>₴</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{42BEF8BF-C139-46FB-B9C0-FB832B9D7FBE}' />
+    </worksheet>
+    <worksheet name='Динаміка ЗП'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book'>Динаміка заробітних плат та розриву між ними </run>
+            <run>Æ&#10;</run>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book' fontsize='12'>Æ </run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (%)' datatype='real' name='[Calculation_0349956953837569]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(1 - (AVG([Зарплата жінок]) / AVG([Зарплата чоловіків]))) * 100' />
+            </column>
+            <column-instance column='[Зарплата жінок]' derivation='Avg' name='[avg:Зарплата жінок:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Зарплата чоловіків]' derivation='Avg' name='[avg:Зарплата чоловіків:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953837569]' derivation='User' name='[usr:Calculation_0349956953837569:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата жінок:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата чоловіків:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата жінок:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1w755j500q9p9u17h5q8y1654sxq].[avg:Зарплата чоловіків:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='title' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' scope='rows' value='Середня заробітня плата' />
+            <format attr='title' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' scope='rows' value='Розрив' />
+            <format attr='height' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='37' />
+            <format attr='width' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='75' />
+            <format attr='width' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='75' />
+            <format attr='tick-color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='#1b1b1b' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='bold' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='#333333' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='#333333' />
+            <format attr='text-orientation' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='0' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='8' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='8' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='c#,##0&quot; ₴&quot;;-#,##0&quot; ₴&quot;' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='#ffffff' />
+            <format attr='vertical-align' data-class='subtotal' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='top' />
+            <format attr='text-orientation' data-class='subtotal' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='0' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='font-size' value='10' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='#333333' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='bold' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='#333333' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='10' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='bold' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='#333333' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='bold' />
+            <format attr='color' scope='rows' value='#1b1b1b' />
+            <format attr='text-orientation' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='0' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='8' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='c#,##0&quot;%&quot;;-#,##0&quot;%&quot;' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='8' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' value='c#,##0,K&quot; ₴&quot;;-#,##0,K&quot; ₴&quot;' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]' max='32294.457142899999' min='18.0' num-steps='2' palette='gray_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' value='Середні заробітні плати за статтю'>
+              <formatted-text>
+                <run bold='true'>Середні заробітні плати за статтю</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+            <format attr='color' value='#d37295' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='off' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-transparency' value='255' />
+                <format attr='mark-line-pattern' value='solid' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]'>
+            <view>
+              <breakdown value='off' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' />
+              <lod column='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]>:	]]></run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values]> ]]></run>
+                <run fontcolor='#000000' fontname='Benton Sans Book'>₴</run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-transparency' value='255' />
+                <format attr='mark-line-pattern' value='solid' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]'>
+            <view>
+              <breakdown value='off' />
+            </view>
+            <mark class='Line' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Гендерний розрив (%):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='2.4640884399414062' />
+                <format attr='mark-color' value='#555555' />
+                <format attr='mark-line-pattern' value='solid' />
+                <format attr='mark-markers-mode' value='auto' />
+                <format attr='mark-transparency' value='129' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1w755j500q9p9u17h5q8y1654sxq].[Multiple Values] + [federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk])</rows>
+        <cols>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</cols>
+      </table>
+      <simple-id uuid='{138E03A7-FDFD-4B0C-8713-E2BF69DDA03C}' />
+    </worksheet>
+    <worksheet name='Динаміка розриву'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#666666' fontname='Benton Sans Book'>&lt;Sheet Name&gt;</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Динаміка розриву' datatype='real' default-format='*+#,##0.00 &quot;в.п.&quot;;-#,##0.00 &quot;в.п.&quot;' name='[Calculation_1020659372466176]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(AVG(IF [Період] = &apos;2026-Q1&apos; THEN [Розрив (%)] END))-(AVG(IF [Період] = &apos;2021-Q1&apos; THEN [Розрив (%)] END))' />
+            </column>
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1020659372466176]' derivation='User' name='[usr:Calculation_1020659372466176:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Розрив (%)]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_1020659372466176:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'>&lt;</run>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'>[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_1020659372466176:qk]</run>
+                <run bold='true' fontalignment='0' fontcolor='#666666' fontname='Benton Sans Book' fontsize='24'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{6724E128-2820-4E62-B77E-7CA755899C9F}' />
+    </worksheet>
+    <worksheet name='Найбільший розрив'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#666666' fontname='Benton Sans Book'>Топ 10 галузей з найбільшим  розривом за статтю</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+            </column>
+            <column caption='Гендерний розрив (%)' datatype='real' name='[Calculation_0349956953837569]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(1 - (AVG([Зарплата жінок]) / AVG([Зарплата чоловіків]))) * 100' />
+            </column>
+            <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953788416]' derivation='User' name='[usr:Calculation_0349956953788416:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0349956953837569]' derivation='User' name='[usr:Calculation_0349956953837569:qk]' pivot='key' type='quantitative' />
+            <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_0349956953837569]' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Вид економічної діяльності:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' scope='cols' value='Розрив між заробітніми платами ' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='10' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='c#,##0&quot; ₴&quot;;-#,##0&quot; ₴&quot;' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='144' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#000000' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-orientation' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' value='-90' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='bold' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='10' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='#555555' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='10' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='8' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='#555555' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='c#,##0,K&quot; ₴&quot;;-#,##0,K&quot; ₴&quot;' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <format attr='font-size' value='10' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#d37295' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' />
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Вид економічної діяльності:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Гендерний розрив (%):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]>%]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='8'>&lt;</run>
+                <run fontsize='8'>[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]</run>
+                <run fontsize='8'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#e799b3' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</rows>
+        <cols>[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]</cols>
+      </table>
+      <simple-id uuid='{7D0F19B3-46DC-487A-A8D3-304D6598C1F4}' />
+    </worksheet>
+    <worksheet name='Найменший розрив'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#666666' fontname='Benton Sans Book'>Топ 10 галузей з найменшим  розривом за статтю</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column caption='Гендерний розрив (грн)' datatype='real' name='[Calculation_0349956953788416]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([Зарплата чоловіків]) - AVG([Зарплата жінок])' />
+            </column>
+            <column caption='Гендерний розрив (%)' datatype='real' name='[Calculation_0349956953837569]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(1 - (AVG([Зарплата жінок]) / AVG([Зарплата чоловіків]))) * 100' />
+            </column>
+            <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0349956953788416]' derivation='User' name='[usr:Calculation_0349956953788416:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0349956953837569]' derivation='User' name='[usr:Calculation_0349956953837569:qk]' pivot='key' type='quantitative' />
+            <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Зарплата жінок]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Зарплата чоловіків]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]'>
+            <groupfilter count='10' end='bottom' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='[Calculation_0349956953837569]' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Авіаційний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Будівництво&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виготовлення виробів з деревини, паперу та  поліграфічна діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво автотранспортних засобів, причепів і напівпричепів та інших транспортних засобів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво гумових і пластмасових виробів, іншої неметалевої мінеральної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво електричного устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво коксу та продуктів нафтоперероблення&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво комп&apos;ютерів, електронної та оптичної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво машин і устатковання, н.в.і.у.&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво меблів, іншої продукції; ремонт і монтаж машин і устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво основних фармацевтичних продуктів і фармацевтичних препаратів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво харчових продуктів, напоїв і тютюнових виробів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво хімічних речовин і хімічної продукції&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водопостачання; каналізація, поводження з відходами&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Державне управління й оборона; обов&apos;язкове соціальне страхування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері адміністративного та допоміжного обслуговування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері творчості, мистецтва та розваг&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добування кам&apos;яного та бурого вугілля&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добувна промисловість і розроблення кар&apos;єрів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Інформація та телекомунікації&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Металургійне виробництво, виробництво готових металевих виробів, крім машин і устатковання&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Мистецтво, спорт, розваги та відпочинок&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наземний і трубопровідний транспорт&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наукові дослідження та розробки&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Операції з нерухомим майном&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Оптова та роздрібна торгівля; ремонт автотранспортних засобів і мотоциклів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Освіта&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я та надання соціальної допомоги&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Переробна промисловість&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Постачання електроенергії, газу, пари та кондиційованого повітря&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Поштова та кур&apos;єрська діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Промисловість&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Професійна, наукова та технічна діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство та надання пов&apos;язаних із ними послуг&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство, лісове господарство та рибне господарство&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Складське господарство та допоміжна діяльність у сфері транспорту&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Текстильне виробництво, виробництво одягу, шкіри, виробів зі шкіри та інших матеріалів&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Тимчасове розміщування й організація харчування&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Транспорт, складське господарство, поштова та кур&apos;єрська діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Фінансова та страхова діяльність&quot;' />
+                  <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Функціювання бібліотек, архівів, музеїв та інших закладів культури&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' scope='cols' value='Розрив між заробітніми платами ' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='vertical-align' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='center' />
+            <format attr='text-align' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='right' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='#555555' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='10' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='c#,##0&quot; ₴&quot;;-#,##0&quot; ₴&quot;' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='128' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#666666' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='#555555' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='bold' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' value='n#,##0;-#,##0' />
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='#555555' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='10' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' value='8' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' value='c#,##0&quot; ₴&quot;;-#,##0&quot; ₴&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <tooltip column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]' />
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Вид  діяльності:&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Гендерний розрив (%):&#9;</run>
+                <run bold='true'><![CDATA[<[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953837569:qk]>%]]></run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='8'>&lt;</run>
+                <run fontsize='8'>[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]</run>
+                <run fontsize='8'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</rows>
+        <cols>[federated.1w755j500q9p9u17h5q8y1654sxq].[usr:Calculation_0349956953788416:qk]</cols>
+        <show-full-range>
+          <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[Розрив (%) (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{737EB8BF-E293-4258-A36B-31C8CE4EB40B}' />
+    </worksheet>
+    <worksheet name='Розподіл галузей'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#555555' fontname='Benton Sans Book'>Розподіл галузей за рівнем розриву</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+            <column-instance column='[Вид економічної діяльності]' derivation='CountD' name='[ctd:Вид економічної діяльності:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Розрив (%) (bin)]' derivation='None' name='[none:Розрив (%) (bin):ok]' pivot='key' type='ordinal' />
+            <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+            <column aggregation='None' caption='Діапазон розриву (%)' datatype='integer' name='[Розрив (%) (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='0' formula='[Розрив (%)]' peg='0' size='5' />
+            </column>
+            <column datatype='real' name='[Розрив (%)]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Авіаційний транспорт&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Будівництво&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виготовлення виробів з деревини, паперу та  поліграфічна діяльність&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво автотранспортних засобів, причепів і напівпричепів та інших транспортних засобів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво гумових і пластмасових виробів, іншої неметалевої мінеральної продукції&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво електричного устатковання&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво коксу та продуктів нафтоперероблення&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво комп&apos;ютерів, електронної та оптичної продукції&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво машин і устатковання, н.в.і.у.&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво меблів, іншої продукції; ремонт і монтаж машин і устатковання&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво основних фармацевтичних продуктів і фармацевтичних препаратів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво харчових продуктів, напоїв і тютюнових виробів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Виробництво хімічних речовин і хімічної продукції&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водний транспорт&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Водопостачання; каналізація, поводження з відходами&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Державне управління й оборона; обов&apos;язкове соціальне страхування&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері адміністративного та допоміжного обслуговування&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Діяльність у сфері творчості, мистецтва та розваг&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добування кам&apos;яного та бурого вугілля&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Добувна промисловість і розроблення кар&apos;єрів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Інформація та телекомунікації&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Металургійне виробництво, виробництво готових металевих виробів, крім машин і устатковання&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Мистецтво, спорт, розваги та відпочинок&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наземний і трубопровідний транспорт&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Наукові дослідження та розробки&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Операції з нерухомим майном&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Оптова та роздрібна торгівля; ремонт автотранспортних засобів і мотоциклів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Освіта&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Охорона здоров&apos;я та надання соціальної допомоги&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Переробна промисловість&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Постачання електроенергії, газу, пари та кондиційованого повітря&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Поштова та кур&apos;єрська діяльність&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Промисловість&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Професійна, наукова та технічна діяльність&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство та надання пов&apos;язаних із ними послуг&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Сільське господарство, лісове господарство та рибне господарство&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Складське господарство та допоміжна діяльність у сфері транспорту&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Текстильне виробництво, виробництво одягу, шкіри, виробів зі шкіри та інших матеріалів&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Тимчасове розміщування й організація харчування&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Транспорт, складське господарство, поштова та кур&apos;єрська діяльність&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Фінансова та страхова діяльність&quot;' />
+              <groupfilter function='member' level='[none:Вид економічної діяльності:nk]' member='&quot;Функціювання бібліотек, архівів, музеїв та інших закладів культури&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]</column>
+            <column>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' scope='rows' value='Кількість галузей' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='#666666' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='11' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='color' value='#666666' />
+            <format attr='font-size' value='10' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='#555555' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='bold' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' value='10' />
+            <format attr='font-size' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Розрив (%) (bin):ok]' value='10' />
+            <format attr='font-weight' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Розрив (%) (bin):ok]' value='bold' />
+            <format attr='text-format' field='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Розрив (%) (bin):ok]' value='n#,##0&quot;%&quot;;-#,##0&quot;%&quot;' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#000000' fontname='Benton Sans Book'><![CDATA[Діапазон розриву: <[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Розрив (%) (bin):ok]> ]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#000000' fontname='Benton Sans Book'><![CDATA[Кількість галузей: <[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#666666' fontsize='12'>&lt;</run>
+                <run bold='true' fontcolor='#666666' fontsize='12'>[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]</run>
+                <run bold='true' fontcolor='#666666' fontsize='12'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='size' value='1.9890055656433105' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1w755j500q9p9u17h5q8y1654sxq].[ctd:Вид економічної діяльності:qk]</rows>
+        <cols>[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Розрив (%) (bin):ok]</cols>
+      </table>
+      <simple-id uuid='{9C6B3432-95F1-49CD-860D-523929A894AD}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Розрив оплати праці'>
+      <style />
+      <size maxheight='900' maxwidth='1800' minheight='900' minwidth='1800' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='Data (gender_pay_gap)' name='federated.1w755j500q9p9u17h5q8y1654sxq' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1w755j500q9p9u17h5q8y1654sxq'>
+        <column-instance column='[Вид економічної діяльності]' derivation='None' name='[none:Вид економічної діяльності:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Період]' derivation='None' name='[none:Період:nk]' pivot='key' type='nominal' />
+        <column caption='Діяльність' datatype='string' name='[Вид економічної діяльності]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Період]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='12111' id='5' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='84500' x='1944' y='8444'>
+          <zone h='12112' id='7' name='Абсолютний розрив грн' w='21167' x='1944' y='8444'>
+            <layout-cache fixed-size-h='126' fixed-size-w='160' type-h='fixed' type-w='fixed' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='12112' id='8' name='Max розрив грн' w='21111' x='23111' y='8444'>
+            <layout-cache fixed-size-w='180' type-h='fixed' type-w='fixed' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='12112' id='9' name='Min розрив грн.' w='21111' x='44222' y='8444'>
+            <layout-cache fixed-size-w='160' type-h='fixed' type-w='fixed' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='12112' id='10' name='Динаміка розриву' w='21111' x='65333' y='8444'>
+            <layout-cache fixed-size-w='220' type-h='fixed' type-w='fixed' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+        </zone>
+        <zone forceUpdate='true' h='6667' id='6' type-v2='text' w='96111' x='167' y='1444'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#555555' fontname='Benton Sans Book' fontsize='15'>Розрив в оплаті праці в Україні за статтю (2021–2026)</run>
+            <run fontalignment='1'>Æ&#10;</run>
+            <run fontalignment='1' fontname='Benton Sans Book' fontsize='11'>Дані за 2022 рік та Q2–Q4 2023 року відсутні у зв&apos;язку з обмеженням оприлюднення статистичної інформації Держстатом в умовах воєнного стану</run>
+          </formatted-text>
+        </zone>
+        <zone h='37111' id='11' param='horz' type-v2='layout-flow' w='99500' x='278' y='20444'>
+          <zone h='37111' id='14' name='Динаміка ЗП' w='53777' x='278' y='20444'>
+            <layout-cache cell-count-w='14' non-cell-size-w='151' type-h='fixed' type-w='cell' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='37111' id='13' name='Розподіл галузей' w='45702' x='54055' y='20444'>
+            <layout-cache cell-count-w='13' minheight='193' non-cell-size-w='64' type-h='scalable' type-w='cell' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+        </zone>
+        <zone h='37111' id='12' param='horz' type-v2='layout-flow' w='99556' x='333' y='58333'>
+          <zone h='37111' id='17' name='Найбільший розрив' w='50222' x='333' y='58333'>
+            <layout-cache minwidth='244' type-h='fixed' type-w='scalable' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='37111' id='16' name='Найменший розрив' w='49333' x='50555' y='58333'>
+            <layout-cache minwidth='228' type-h='fixed' type-w='scalable' />
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+        </zone>
+        <zone h='5333' id='15' name='Динаміка ЗП' pane-specification-id='3' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' show-title='false' type-v2='color' w='13667' x='37833' y='23000' />
+        <zone h='7778' id='22' mode='checkdropdown' name='Динаміка ЗП' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' show-apply='true' type-v2='filter' values='database' w='9667' x='87056' y='1556' />
+        <zone h='8556' id='23' mode='checkdropdown' name='Найбільший розрив' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' show-apply='true' type-v2='filter' values='database' w='9333' x='87222' y='9333' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1850' minheight='1850' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='33' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='32' param='vert' type-v2='layout-flow' w='99112' x='444' y='889'>
+                <zone forceUpdate='true' h='6667' id='6' type-v2='text' w='96111' x='167' y='1444'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#555555' fontname='Benton Sans Book' fontsize='15'>Розрив в оплаті праці в Україні за статтю (2021–2026)</run>
+                    <run fontalignment='1'>Æ&#10;</run>
+                    <run fontalignment='1' fontname='Benton Sans Book' fontsize='11'>Дані за 2022 рік та Q2–Q4 2023 року відсутні у зв&apos;язку з обмеженням оприлюднення статистичної інформації Держстатом в умовах воєнного стану</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='101' h='12112' id='7' is-fixed='true' name='Абсолютний розрив грн' w='21167' x='1944' y='8444'>
+                  <layout-cache fixed-size-h='126' fixed-size-w='160' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='101' h='12112' id='8' is-fixed='true' name='Max розрив грн' w='21111' x='23111' y='8444'>
+                  <layout-cache fixed-size-w='180' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='101' h='12112' id='9' is-fixed='true' name='Min розрив грн.' w='21111' x='44222' y='8444'>
+                  <layout-cache fixed-size-w='160' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='101' h='12112' id='10' is-fixed='true' name='Динаміка розриву' w='21111' x='65333' y='8444'>
+                  <layout-cache fixed-size-w='220' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7778' id='22' mode='checkdropdown' name='Динаміка ЗП' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Період:nk]' show-apply='true' type-v2='filter' values='database' w='9667' x='87056' y='1556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37111' id='14' is-fixed='true' name='Динаміка ЗП' w='53777' x='278' y='20444'>
+                  <layout-cache cell-count-w='14' non-cell-size-w='151' type-h='fixed' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5333' id='15' name='Динаміка ЗП' pane-specification-id='3' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' show-title='false' type-v2='color' w='13667' x='37833' y='23000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37111' id='13' is-fixed='true' name='Розподіл галузей' w='45702' x='54055' y='20444'>
+                  <layout-cache cell-count-w='13' minheight='193' non-cell-size-w='64' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8556' id='23' mode='checkdropdown' name='Найбільший розрив' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[none:Вид економічної діяльності:nk]' show-apply='true' type-v2='filter' values='database' w='9333' x='87222' y='9333'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37111' id='17' is-fixed='true' name='Найбільший розрив' w='50222' x='333' y='58333'>
+                  <layout-cache minwidth='244' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='37111' id='16' is-fixed='true' name='Найменший розрив' w='49333' x='50555' y='58333'>
+                  <layout-cache minwidth='228' type-h='fixed' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{B7F07D93-A9BF-422A-BCFB-4B761BD78DC2}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' show-side-pane='false' source-height='37'>
+    <window class='worksheet' name='Динаміка ЗП'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='3' param='[federated.1w755j500q9p9u17h5q8y1654sxq].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{6B8E69EC-7E7D-4B3D-8C28-628241D7F364}' />
+    </window>
+    <window class='worksheet' name='Найбільший розрив'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{11347AB4-AF48-4A4B-B030-B03C4495EC18}' />
+    </window>
+    <window class='worksheet' name='Найменший розрив'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{CFD07CB6-B3F9-4A30-9C80-2127E6DCAE01}' />
+    </window>
+    <window class='worksheet' name='Розподіл галузей'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{0D5AB003-4DBF-4B49-ADF4-6BABC0387977}' />
+    </window>
+    <window class='worksheet' name='Абсолютний розрив грн'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{321B1B85-B925-4889-905B-C1E7AE99DEB2}' />
+    </window>
+    <window class='worksheet' name='Max розрив грн'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4EB81BDD-E45A-44ED-A9FE-B331A13EA0ED}' />
+    </window>
+    <window class='worksheet' name='Min розрив грн.'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D67F7FE7-5401-4429-9335-E5A1A49D8874}' />
+    </window>
+    <window class='worksheet' name='Динаміка розриву'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FD502A43-9E25-4DFC-9D6E-A18C6CD8611B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Розрив оплати праці'>
+      <viewpoints>
+        <viewpoint name='Max розрив грн'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Min розрив грн.'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Абсолютний розрив грн'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Динаміка ЗП'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Динаміка розриву'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Найбільший розрив'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Найменший розрив'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Розподіл галузей'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='6' />
+      <simple-id uuid='{4F2B86C1-94D3-4723-89DF-71B15D01F9B0}' />
+    </window>
+  </windows>
+</workbook>
